@@ -1,22 +1,21 @@
-
-# Frontend Internship Test — Product Listing Page
+# 🧩 Frontend Internship Test — Product Listing Page
 
 ## 🔗 Live Demo
-**[my-artic-gallery.netlify.app](https://my-artic-gallery.netlify.app)**
+**[https://my-artic-gallery.netlify.app](https://my-artic-gallery.netlify.app)**
 
 ## 🛠️ Tech Stack
 - **React + TypeScript + Vite**
 - **PrimeReact** (for DataTable and UI components)
 - **Tailwind CSS** (for layout and styling)
-- **Netlify** (for deployment)
+- **Netlify** (for hosting & deployment)
 
 ## 📄 Features Implemented
-✅ Responsive **Product Listing Page** matching the provided Figma design  
-✅ Displays product details in a **PrimeReact DataTable**  
-✅ Implemented **search and selection panel**  
-✅ Applied **colors, font, and layout** based on Figma  
-✅ Build and deployed successfully on Netlify  
-✅ Used **TypeScript** for type safety and cleaner code  
+✅ Fully responsive **Product Listing Page** matching the provided Figma design  
+✅ Product details displayed using **PrimeReact DataTable**  
+✅ Functional **search and selection panel**  
+✅ Applied Figma’s **color palette, fonts, and spacing** for pixel-perfect alignment  
+✅ Successfully **built and deployed** on Netlify  
+✅ **Type-safe** implementation using TypeScript for cleaner, maintainable code  
 
 ## 📁 Folder Structure
 my-artic-app/
@@ -31,11 +30,11 @@ my-artic-app/
 ├── tsconfig.json
 └── vite.config.ts
 
-
 ## 🚀 Deployment Steps
-1. Run `npm run build` to generate production build  
-2. Deployed the `/dist` folder to **Netlify** via GitHub  
+1. Run `npm run build` to generate a production-ready build  
+2. Deployed the `/dist` folder automatically via **GitHub → Netlify CI/CD** integration  
 
 ## 👩‍💻 Developed By
 **Nishika Chandak**  
-Frontend Developer | React + TypeScript + Tailwind
+Frontend Developer | React • TypeScript • Tailwind CSS  
+[GitHub Profile](https://github.com/Nishika1602)
