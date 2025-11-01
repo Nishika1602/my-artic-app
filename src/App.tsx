@@ -1,5 +1,5 @@
 // src/App.tsx
-import React, { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { DataTable } from 'primereact/datatable';
 import { Column } from 'primereact/column';
 import { fetchArtworks } from './api';
@@ -44,7 +44,7 @@ export default function App() {
   const titleBody = (row: ArtWork) => <div className="truncate" title={row.title}>{row.title}</div>;
   const artistBody = (row: ArtWork) => <div className="truncate" title={row.artist_display}>{row.artist_display}</div>;
   const originBody = (row: ArtWork) => <div className="truncate" title={row.place_of_origin}>{row.place_of_origin}</div>;
-  const inscriptionsBody = (row: ArtWork) => <div className="truncate" title={row.inscriptions}>{row.inscriptions}</div>;
+  const inscriptionsBody = (row: ArtWork) => <div className="truncate" title={row.inscriptions ?? undefined}>{row.inscriptions ?? ''}</div>;
   const dateBody = (row: ArtWork) => {
     const s = row.date_start ?? '';
     const e = row.date_end ?? '';

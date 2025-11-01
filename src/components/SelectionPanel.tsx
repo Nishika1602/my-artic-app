@@ -1,5 +1,5 @@
 // src/components/SelectionPanel.tsx
-import React from 'react';
+
 
 interface Props {
   selectedDetails: Map<number, { title?: string }>;
